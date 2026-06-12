@@ -1,0 +1,44 @@
+Collaborative learning for cyberattack detection in Block chain networks
+
+IEEE Transactions on Systems, Man, and Cybernetics: Systems,Volume:54,Issue:7,Issue Date:July.2024
+
+collaborative_learning
+
+
+
+Members
+--------
+
+
+Fid	
+duration	
+orig_bytes	
+resp_bytes	
+orig_packets	
+resp_packets	 
+Source IP	 
+Source Port	 
+Destination IP	 
+Destination Port	
+Url	
+Cyber Attack Status
+Hash Code
+
+
+
+
+Database
+
+fid
+dur
+ob
+rb
+op
+rp
+si
+sp
+di
+dp
+url
+cas
+hc
